@@ -1,2 +1,7 @@
- Scikit-Learn
- Tensorflow
+streamlit
+pandas
+numpy
+scikit-learn
+tensorflow
+joblib
+matplotlib
